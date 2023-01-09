@@ -1,0 +1,1 @@
+[toyota fortuner 2.8 gr sport 2023](https://toyotapricelistjakarta.com/)
